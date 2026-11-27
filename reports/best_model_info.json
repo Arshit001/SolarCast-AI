@@ -1,0 +1,19 @@
+{
+    "selected_model": "XGBoost",
+    "MAE": 0.033033438362338255,
+    "RMSE": 0.06310249394701742,
+    "R2_Score": 0.9333745704031728,
+    "training_time_seconds": 2.300525665283203,
+    "target": "solar_energy_kwh_per_kwp",
+    "features": [
+        "latitude",
+        "longitude",
+        "poa_wm2",
+        "temperature_c",
+        "wind_speed_ms",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos"
+    ]
+}
